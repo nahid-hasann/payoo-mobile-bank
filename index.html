@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body class="bg-[#f4f5f7] flex flex-col justify-center items-center h-[100vh]">
+
+    <div class="bg-img w-[316px] h-[312px] flex justify-center items-center mb-[-150px]">
+       <img class="mt-[-140px]" src="assets/Group.png" alt="">
+    </div>
+     
+<form class="bg-[#FFFFFF] p-[35px] rounded-md flex flex-col justify-center items-center w-[402px]">
+    <div class="mb-[16px] w-full">
+        <label for="">Mobile NUmber</label>  <br>
+        <input id="mobile-number" type="text" placeholder="Type here" class="input border-none mt-[10px] bg-[#f4f5f7] rounded-[50px]   pl-[14px] pt-[10px] pb-[10px]" />
+        
+    </div>
+     <div class="w-full">
+        <label for="">4 Digit Pin</label>  <br>
+        <input id="pin-number" type="password" placeholder="Type here" class="input  border-none mt-[10px] bg-[#f4f5f7] rounded-[50px]   pl-[14px] pt-[10px] pb-[10px]" />
+     </div>
+              
+
+    <button id="login-button" class="input btn btn-primary w-full bg-[#0874f2] border-none rounded-[50px] mt-[25px] text-white">Login</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
